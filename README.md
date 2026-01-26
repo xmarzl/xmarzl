@@ -12,12 +12,12 @@ I would try to create a community where everyone helps each other.
 But I rather think my next possible job will be something with music.
 Programming should be a hobby.  
 
-My future me:
-01.2025
-My nomad travel was instructive, both: beautiful & difficult.
-Sometimes its numbness, to think that the way to do it all alone is the only way.
-I'm grateful to be a Breathwork Facilitator, helping people.
-But still I need a job before I fully jump into the entrepreneurship.
+My future me:  
+01.2025  
+My nomad travel was instructive, both: beautiful & difficult.  
+Sometimes its numbness, to think that the way to do it all alone is the only way.  
+I'm grateful to be a Breathwork Facilitator, helping people.  
+But still I need a job before I fully jump into the entrepreneurship.  
 
 <!---
 xmarzl/xmarzl is a ✨ special ✨ repository because you are ✨ special ✨
